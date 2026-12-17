@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout — LUMORA</title>
+    <meta
+      name="description"
+      content="Complete your LUMORA simulated checkout order."
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/shop.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+  </head>
+  <body data-page="checkout">
+    <div class="announcement-bar">FREE SHIPPING ON ORDERS OVER $100</div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="header-left">
+          <button
+            type="button"
+            class="icon-btn mobile-menu-btn"
+            data-open-mobile-menu
+            aria-label="Open navigation menu"
+          >
+            <i data-lucide="menu"></i>
+          </button>
+          <a href="/index.html" class="brand-logo">LUMORA</a>
+        </div>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="/index.html" class="nav-link">Home</a>
+          <a href="/shop.html" class="nav-link">Shop</a>
+          <a href="/index.html#collections" class="nav-link">Collections</a>
+          <a href="/index.html#about" class="nav-link">About</a>
+          <a href="/index.html#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="icon-btn" data-open-search aria-label="Search products">
+            <i data-lucide="search"></i>
+          </button>
+          <button type="button" class="icon-btn" data-open-account aria-label="Account">
+            <i data-lucide="user"></i>
+          </button>
+          <a href="/wishlist.html" class="icon-btn" aria-label="Wishlist">
+            <i data-lucide="heart"></i>
+            <span class="icon-counter wishlist-count is-empty">0</span>
+          </a>
+          <button type="button" class="icon-btn" data-open-cart aria-label="Shopping bag">
+            <i data-lucide="shopping-bag"></i>
+            <span class="icon-counter cart-count is-empty">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="/index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href="/cart.html">Shopping Bag</a>
+            <span aria-hidden="true">/</span>
+            <span>Checkout</span>
+          </nav>
+          <h1 class="page-title">CHECKOUT</h1>
+          <p class="page-subtitle">
+            Frontend demonstration checkout — no real payment details are collected or processed.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div id="checkout-main-layout" class="checkout-layout">
+            <form id="checkout-form" class="checkout-card" novalidate>
+              <div class="checkout-section">
+                <h2 class="checkout-step-title">Customer Information</h2>
+                <div class="field-group">
+                  <label for="fullName" class="field-label">Full Name *</label>
+                  <input id="fullName" name="fullName" type="text" class="field-input" placeholder="Alex Morgan" required />
+                  <span id="err-fullName" class="field-error"></span>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="field-group">
+                    <label for="email" class="field-label">Email Address *</label>
+                    <input id="email" name="email" type="email" class="field-input" placeholder="alex@example.com" required />
+                    <span id="err-email" class="field-error"></span>
+                  </div>
+                  <div class="field-group">
+                    <label for="phone" class="field-label">Phone Number *</label>
+                    <input id="phone" name="phone" type="tel" class="field-input" placeholder="+1 555 019 2834" required />
+                    <span id="err-phone" class="field-error"></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="checkout-section">
+                <h2 class="checkout-step-title">Shipping Address</h2>
+                <div class="field-group">
+                  <label for="address" class="field-label">Street Address *</label>
+                  <input id="address" name="address" type="text" class="field-input" placeholder="420 Mercer Street, Apt 4B" required />
+                  <span id="err-address" class="field-error"></span>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="field-group">
+                    <label for="city" class="field-label">City *</label>
+                    <input id="city" name="city" type="text" class="field-input" placeholder="New York" required />
+                    <span id="err-city" class="field-error"></span>
+                  </div>
+                  <div class="field-group">
+                    <label for="postalCode" class="field-label">Postal Code *</label>
+                    <input id="postalCode" name="postalCode" type="text" class="field-input" placeholder="10013" required />
+                    <span id="err-postalCode" class="field-error"></span>
+                  </div>
+                </div>
+
+                <div class="field-group">
+                  <label for="country" class="field-label">Country *</label>
+                  <select id="country" name="country" class="field-select" required>
+                    <option value="United States">United States</option>
+                    <option value="Canada">Canada</option>
+                    <option value="United Kingdom">United Kingdom</option>
+                    <option value="France">France</option>
+                    <option value="Germany">Germany</option>
+                    <option value="Australia">Australia</option>
+                  </select>
+                  <span id="err-country" class="field-error"></span>
+                </div>
+              </div>
+
+              <div class="checkout-section">
+                <h2 class="checkout-step-title">Shipping Method</h2>
+                <label class="radio-option">
+                  <span class="radio-option-main">
+                    <input type="radio" name="shippingMethod" value="standard" checked />
+                    <span>
+                      <span class="radio-option-title">Standard Shipping (3–5 Business Days)</span>
+                      <span class="radio-option-sub">Complimentary over $100, otherwise $10</span>
+                    </span>
+                  </span>
+                  <span class="tabular-nums" style="font-size:0.875rem;font-weight:500;">Free / $10</span>
+                </label>
+
+                <label class="radio-option">
+                  <span class="radio-option-main">
+                    <input type="radio" name="shippingMethod" value="express" />
+                    <span>
+                      <span class="radio-option-title">Express Shipping (1–2 Business Days)</span>
+                      <span class="radio-option-sub">Priority courier with full tracking</span>
+                    </span>
+                  </span>
+                  <span class="tabular-nums" style="font-size:0.875rem;font-weight:500;">$18</span>
+                </label>
+              </div>
+
+              <div class="checkout-section">
+                <h2 class="checkout-step-title">Payment Method</h2>
+                <label class="radio-option">
+                  <span class="radio-option-main">
+                    <input type="radio" name="paymentMethod" value="cod" checked />
+                    <span>
+                      <span class="radio-option-title">Cash on Delivery</span>
+                      <span class="radio-option-sub">Pay upon parcel arrival</span>
+                    </span>
+                  </span>
+                </label>
+
+                <label class="radio-option">
+                  <span class="radio-option-main">
+                    <input type="radio" name="paymentMethod" value="card_demo" />
+                    <span>
+                      <span class="radio-option-title">Simulated Card Payment (Demo)</span>
+                      <span class="radio-option-sub">Instant simulated authorization — no real card input required</span>
+                    </span>
+                  </span>
+                </label>
+
+                <div id="simulated-card-notice" class="demo-payment-note" hidden>
+                  <strong>Demo Mode:</strong> Simulated Card Payment authorizes a test order locally in your browser without collecting or transmitting card numbers.
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full" style="margin-top:1.75rem;">
+                Place Simulated Order
+              </button>
+            </form>
+
+            <aside id="checkout-order-summary" class="summary-card" aria-label="Order summary"></aside>
+          </div>
+
+          <div id="checkout-confirmation" hidden></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="/index.html" class="footer-brand">LUMORA</a>
+            <p class="footer-about">
+              Style That Speaks For You. Modern minimalist wardrobe essentials and lifestyle objects crafted to endure beyond fleeting seasons.
+            </p>
+            <div class="footer-social">
+              <a href="/index.html#contact">Instagram</a>
+              <a href="/index.html#contact">Pinterest</a>
+              <a href="/index.html#contact">Journal</a>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Shop</h3>
+            <ul class="footer-links">
+              <li><a href="/shop.html">All Products</a></li>
+              <li><a href="/shop.html?category=Clothing">Clothing</a></li>
+              <li><a href="/shop.html?category=Accessories">Accessories</a></li>
+              <li><a href="/shop.html?category=Footwear">Footwear</a></li>
+              <li><a href="/shop.html?category=Lifestyle">Lifestyle</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Customer Service</h3>
+            <ul class="footer-links">
+              <li><a href="/cart.html">Shopping Bag</a></li>
+              <li><a href="/wishlist.html">Saved Wishlist</a></li>
+              <li><a href="/checkout.html">Checkout</a></li>
+              <li><a href="/index.html#contact">Shipping &amp; Returns</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">About</h3>
+            <ul class="footer-links">
+              <li><a href="/index.html#about">Our Philosophy</a></li>
+              <li><a href="/index.html#collections">Seasonal Lookbook</a></li>
+              <li><a href="/index.html#contact">Newsletter</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 LUMORA. All rights reserved.</p>
+          <div class="payment-icons">
+            <span class="payment-badge">Visa</span>
+            <span class="payment-badge">Mastercard</span>
+            <span class="payment-badge">Amex</span>
+            <span class="payment-badge">COD</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>

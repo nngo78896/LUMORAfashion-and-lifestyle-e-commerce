@@ -1,0 +1,163 @@
+/* Laptop (1024px) */
+@media (max-width: 1120px) {
+  .category-grid,
+  .product-grid,
+  .search-results-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .shop-controls-bottom {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+}
+
+/* Tablet (768px) */
+@media (max-width: 900px) {
+  .nav-links {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .header-inner {
+    height: 62px;
+    gap: 1rem;
+  }
+
+  .category-grid,
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .story-grid,
+  .pdp-grid,
+  .cart-layout,
+  .checkout-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .pdp-gallery {
+    position: static;
+  }
+
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search-results-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Mobile (390px & 375px) */
+@media (max-width: 600px) {
+  .announcement-bar {
+    font-size: 0.65rem;
+    letter-spacing: 0.1em;
+    min-height: 28px;
+    padding: 0.35rem 0.75rem;
+  }
+
+  .header-inner {
+    height: 56px;
+  }
+
+  .brand-logo {
+    font-size: 1.25rem;
+    letter-spacing: 0.12em;
+  }
+
+  .icon-btn {
+    width: 38px;
+    height: 38px;
+  }
+
+  .hero {
+    min-height: 500px;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem 0.85rem;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem 0.85rem;
+  }
+
+  .product-quick-add {
+    opacity: 1;
+    transform: none;
+    position: static;
+    width: 100%;
+    margin-top: 0.65rem;
+  }
+
+  .product-card-media {
+    margin-bottom: 0.6rem;
+  }
+
+  .shop-controls-bottom,
+  .form-grid-2,
+  .search-results-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .pdp-buy-row {
+    grid-template-columns: 1fr auto;
+  }
+
+  .pdp-qty-stepper {
+    grid-column: 1 / -1;
+    width: fit-content;
+  }
+
+  .cart-page-item {
+    grid-template-columns: 84px 1fr;
+  }
+
+  .cart-page-thumb {
+    width: 84px;
+    height: 84px;
+  }
+
+  .drawer-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .back-to-top {
+    right: 0.85rem;
+    bottom: 0.85rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .product-card-title {
+    font-size: 0.9rem;
+  }
+
+  .btn {
+    padding: 0.8rem 1.25rem;
+  }
+}
